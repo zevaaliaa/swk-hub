@@ -1,0 +1,29 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html { scroll-behavior: smooth; }
+body { @apply bg-white font-body text-brand-deep antialiased; }
+
+:focus-visible { outline: 2px solid #F59E0B; outline-offset: 2px; }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  * { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
+}
+
+/* ---------- Peta (Tahap 4) ---------- */
+.swk-icon { background: transparent; border: 0; }
+.swk-mk { position: relative; display: grid; place-items: center; color: #fff; border: 3px solid #fff; box-shadow: 0 4px 14px rgba(23, 37, 29, 0.35); }
+.swk-mk-store { width: 38px; height: 38px; border-radius: 12px; background: #14532D; }
+.swk-mk-customer { width: 38px; height: 38px; border-radius: 9999px; background: #F59E0B; }
+.swk-mk-driver { width: 46px; height: 46px; border-radius: 9999px; background: #22A06B; }
+.swk-mk-driver.is-stale { background: #7b837e; }
+.swk-pulse { position: absolute; inset: -3px; border-radius: 9999px; border: 2px solid #22A06B; opacity: 0; animation: swk-pulse 2.2s ease-out infinite; }
+.is-stale .swk-pulse { display: none; }
+@keyframes swk-pulse { 0% { transform: scale(1); opacity: 0.7; } 100% { transform: scale(1.9); opacity: 0; } }
+.swk-pin svg { fill: #F59E0B; stroke: #fff; filter: drop-shadow(0 4px 6px rgba(23, 37, 29, 0.4)); }
+.swk-tiles { filter: saturate(0.82) contrast(0.97); }
+.swk-map .leaflet-container { font-family: inherit; background: #E9F7EF; }
+.swk-map .leaflet-tooltip { font-weight: 600; border-radius: 9999px; padding: 4px 10px; border: 0; box-shadow: 0 2px 8px rgba(23, 37, 29, 0.25); }
+.swk-map .leaflet-control-zoom a { color: #14532D; }

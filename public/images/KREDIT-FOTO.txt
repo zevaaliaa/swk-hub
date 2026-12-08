@@ -1,0 +1,10 @@
+KREDIT FOTO
+===========
+Foto sayur dan buah pada produk, hero beranda (hero.jpg), dan tentang.jpg dibuat dari foto asli
+dataset "Fruits-360" (Mihai Oltean, Horea Muresan; https://github.com/Horea94/Fruit-Images-Dataset),
+dipakai di bawah Lisensi MIT (teks lengkap: LISENSI-FRUITS360-MIT.txt). Foto dipotong dari latar putihnya,
+diperbesar, lalu ditata ulang menjadi komposisi baru.
+
+Dataset ini hanya mencakup sebagian sayur dan buah. Produk lain (bayam, kangkung, cabai, ayam, ikan, telur, dll)
+memakai foto yang Anda unduh sendiri dengan `npm run photos` (Pexels / Wikimedia Commons) atau foto unggahan penjual.
+Daftar kredit foto hasil unduhan ditulis otomatis ke berkas KREDIT-FOTO-*.txt di folder ini.
